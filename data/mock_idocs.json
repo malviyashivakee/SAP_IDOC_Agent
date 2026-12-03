@@ -1,0 +1,35 @@
+
+[
+  {
+    "idoc_number": "000000100001",
+    "status": "51",
+    "message_type": "ORDERS",
+    "created_at": "2026-10-09T09:00:00",
+    "error_message": "Customer number does not exist",
+    "source_system": "SAP_ECC"
+  },
+  {
+    "idoc_number": "000000100002",
+    "status": "53",
+    "message_type": "ORDERS",
+    "created_at": "2026-10-09T09:05:00",
+    "error_message": "",
+    "source_system": "SAP_ECC"
+  },
+  {
+    "idoc_number": "000000100003",
+    "status": "51",
+    "message_type": "MATMAS",
+    "created_at": "2026-10-09T09:10:00",
+    "error_message": "Material data is incomplete",
+    "source_system": "SAP_ECC"
+  },
+  {
+    "idoc_number": "000000100004",
+    "status": "51",
+    "message_type": "DEBMAS",
+    "created_at": "2026-10-09T09:15:00",
+    "error_message": "Partner profile not configured",
+    "source_system": "SAP_ECC"
+  }
+]
