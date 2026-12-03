@@ -9,3 +9,5 @@ venv/
 .ruff_cache/
 .env
 venv/
+.venv311/
+.venv1/
